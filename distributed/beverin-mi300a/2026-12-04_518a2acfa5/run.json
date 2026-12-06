@@ -1,0 +1,2475 @@
+{
+  "machine": "beverin-mi300a",
+  "node": "nid002418",
+  "gpu": {
+    "gpu": "Aqua Vanjaram [Instinct MI300A]",
+    "driver": "6.12.12",
+    "clocks": {
+      "sclk_mhz": 96,
+      "mclk_mhz": 1300,
+      "fclk_mhz": 2000
+    },
+    "binding": {
+      "srun": [
+        "srun",
+        "--ntasks=1",
+        "--gpus-per-task=1",
+        "--cpus-per-task=24",
+        "--hint=nomultithread",
+        "--export=ALL,OMP_NUM_THREADS=20"
+      ],
+      "visible_devices": "0",
+      "cpus": "0-23"
+    }
+  },
+  "toolchain": {
+    "g++": "g++ (Spack GCC) 13.4.0",
+    "clang++": "AMD clang version 18.0.0git",
+    "cmake": "cmake version 3.31.9"
+  },
+  "uenv": "prgenv-gnu/25.07-6.3.3:v12",
+  "cmake_cache": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_COMPILER": "/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn/bin/g++",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+    "CMAKE_CXX_FLAGS_COVERAGE": "-g -O0 --coverage",
+    "CMAKE_CXX_FLAGS_DEBUG": "-g",
+    "CMAKE_CXX_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+    "CMAKE_CXX_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+    "CMAKE_CXX_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+    "CMAKE_CXX_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+    "CMAKE_C_COMPILER": "/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn/bin/gcc",
+    "CMAKE_EXE_LINKER_FLAGS": "",
+    "CMAKE_EXE_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_EXE_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_EXE_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_HIP_COMPILER": "/user-environment/env/default/bin/clang++",
+    "CMAKE_HIP_FLAGS": "--gcc-toolchain=/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn",
+    "CMAKE_HIP_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+    "CMAKE_HIP_FLAGS_COVERAGE": "-g -O0 --coverage",
+    "CMAKE_HIP_FLAGS_DEBUG": "-g -O",
+    "CMAKE_HIP_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+    "CMAKE_HIP_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+    "CMAKE_HIP_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_HIP_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+    "CMAKE_HIP_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+    "CMAKE_HIP_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+    "CMAKE_MODULE_LINKER_FLAGS": "",
+    "CMAKE_MODULE_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_MODULE_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_SHARED_LINKER_FLAGS": "",
+    "CMAKE_SHARED_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_SHARED_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_STATIC_LINKER_FLAGS": "",
+    "CMAKE_STATIC_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_STATIC_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "GINKGO_BENCHMARK_ENABLE_TUNING": "OFF",
+    "GINKGO_BUILD_BENCHMARKS": "ON",
+    "GINKGO_BUILD_CUDA": "OFF",
+    "GINKGO_BUILD_DOC": "OFF",
+    "GINKGO_BUILD_EXAMPLES": "OFF",
+    "GINKGO_BUILD_HIP": "ON",
+    "GINKGO_BUILD_MPI": "ON",
+    "GINKGO_BUILD_OMP": "ON",
+    "GINKGO_BUILD_PAPI_SDE": "OFF",
+    "GINKGO_BUILD_REFERENCE": "ON",
+    "GINKGO_BUILD_SYCL": "OFF",
+    "GINKGO_BUILD_TESTS": "OFF",
+    "GINKGO_BUILD_UMPIRE": "OFF",
+    "GINKGO_CHECK_CIRCULAR_DEPS": "OFF",
+    "GINKGO_CI_TEST_OMP_PARALLELISM": "4",
+    "GINKGO_CONFIG_LOG_DETAILED": "OFF",
+    "GINKGO_CUDA_ARCHITECTURES": "Auto",
+    "GINKGO_DEVEL_TOOLS": "OFF",
+    "GINKGO_DPCPP_SINGLE_MODE": "OFF",
+    "GINKGO_ENABLE_BFLOAT16": "OFF",
+    "GINKGO_ENABLE_HALF": "OFF",
+    "GINKGO_EXTENSION_KOKKOS_CHECK_TYPE_ALIGNMENT": "ON",
+    "GINKGO_FAST_TESTS": "OFF",
+    "GINKGO_FORCE_GPU_AWARE_MPI": "ON",
+    "GINKGO_HIP_AMD_UNSAFE_ATOMIC": "ON",
+    "GINKGO_INSTALL_RPATH": "ON",
+    "GINKGO_INSTALL_RPATH_DEPENDENCIES": "OFF",
+    "GINKGO_INSTALL_RPATH_ORIGIN": "ON",
+    "GINKGO_JACOBI_FULL_OPTIMIZATIONS": "OFF",
+    "GINKGO_MIXED_PRECISION": "OFF",
+    "GINKGO_SKIP_DEPENDENCY_UPDATE": "ON",
+    "GINKGO_SPLIT_TEMPLATE_INSTANTIATIONS": "ON",
+    "GINKGO_TEST_NONDEFAULT_STREAM": "OFF",
+    "GINKGO_VERBOSE_LEVEL": "1",
+    "GINKGO_WITH_CCACHE": "ON",
+    "GINKGO_WITH_CLANG_TIDY": "OFF",
+    "GINKGO_WITH_IWYU": "OFF"
+  },
+  "ginkgo": {
+    "commit": "518a2acfa5649cc51fc4ab89d70cac0c6a8a46a1",
+    "commit_date": "2026-12-04",
+    "develop_base": "518a2acfa5649cc51fc4ab89d70cac0c6a8a46a1",
+    "ref": "origin/develop"
+  },
+  "dataset_version": null,
+  "script_version": "f633a5e5351e48258fd0ac8bb12aa8f789c10e2b",
+  "started": "2026-12-06T02:50:40+00:00",
+  "finished": "2026-12-06T03:41:25+00:00",
+  "groups": {},
+  "kind": "distributed",
+  "distributed": {
+    "gpu_counts": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "gpus_per_node": 4,
+    "nodes": "nid[002418,002420,002422,002444,002446,002476,002480,002482,002488,002508,002510,002512,002514,002664,002728,002770]",
+    "rows_per_gpu": 16777216
+  },
+  "gpus": {
+    "1": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 3.7541185561567545,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 750,
+              "accel1_energy": 608,
+              "accel2_energy": 716,
+              "accel3_energy": 615,
+              "capped_energy": 0,
+              "energy": 3022,
+              "overshoot_energy": 0
+            },
+            "seconds": 3.748898766003549
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 12.611547901993617,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2487,
+              "accel1_energy": 2030,
+              "accel2_energy": 2384,
+              "accel3_energy": 2039,
+              "capped_energy": 0,
+              "energy": 10319,
+              "overshoot_energy": 0
+            },
+            "seconds": 12.605817449046299
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 40.73414146597497,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 8330,
+              "accel1_energy": 6749,
+              "accel2_energy": 8011,
+              "accel3_energy": 6847,
+              "capped_energy": 0,
+              "energy": 33533,
+              "overshoot_energy": 0
+            },
+            "seconds": 40.72591100796126
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 123.76740289083682,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 12303,
+              "accel1_energy": 9925,
+              "accel2_energy": 11765,
+              "accel3_energy": 10137,
+              "capped_energy": 0,
+              "energy": 49680,
+              "overshoot_energy": 0
+            },
+            "seconds": 60.57527717598714
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 12841,
+              "accel1_energy": 10280,
+              "accel2_energy": 12316,
+              "accel3_energy": 10518,
+              "capped_energy": 0,
+              "energy": 51712,
+              "overshoot_energy": 0
+            },
+            "seconds": 63.18284240993671
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 155.8443794969935,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 5163,
+              "accel1_energy": 4183,
+              "accel2_energy": 4951,
+              "accel3_energy": 4283,
+              "capped_energy": 0,
+              "energy": 20936,
+              "overshoot_energy": 0
+            },
+            "seconds": 25.58244214183651
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 6060,
+              "accel1_energy": 4876,
+              "accel2_energy": 5783,
+              "accel3_energy": 4988,
+              "capped_energy": 0,
+              "energy": 24474,
+              "overshoot_energy": 0
+            },
+            "seconds": 29.889545063022524
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 20333,
+              "accel1_energy": 16225,
+              "accel2_energy": 19423,
+              "accel3_energy": 16629,
+              "capped_energy": 0,
+              "energy": 81798,
+              "overshoot_energy": 0
+            },
+            "seconds": 100.36164221796207
+          }
+        ]
+      }
+    },
+    "2": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 4.555347881978378,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 970,
+              "accel1_energy": 781,
+              "accel2_energy": 937,
+              "accel3_energy": 806,
+              "capped_energy": 0,
+              "energy": 3939,
+              "overshoot_energy": 0
+            },
+            "seconds": 4.550475317984819
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 13.419417640892789,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2730,
+              "accel1_energy": 2179,
+              "accel2_energy": 2620,
+              "accel3_energy": 2245,
+              "capped_energy": 0,
+              "energy": 10942,
+              "overshoot_energy": 0
+            },
+            "seconds": 13.412035288987681
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 42.04206866608001,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 8531,
+              "accel1_energy": 6893,
+              "accel2_energy": 8166,
+              "accel3_energy": 7116,
+              "capped_energy": 0,
+              "energy": 34588,
+              "overshoot_energy": 0
+            },
+            "seconds": 42.03194730891846
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 144.256576691987,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 20258,
+              "accel1_energy": 17098,
+              "accel2_energy": 12755,
+              "accel3_energy": 10845,
+              "capped_energy": 0,
+              "energy": 66965,
+              "overshoot_energy": 0
+            },
+            "seconds": 65.34089126903564
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 16088,
+              "accel1_energy": 12581,
+              "accel2_energy": 15319,
+              "accel3_energy": 13109,
+              "capped_energy": 0,
+              "energy": 64685,
+              "overshoot_energy": 0
+            },
+            "seconds": 78.90477454196662
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 162.99067299999297,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 5291,
+              "accel1_energy": 4243,
+              "accel2_energy": 5050,
+              "accel3_energy": 4303,
+              "capped_energy": 0,
+              "energy": 21537,
+              "overshoot_energy": 0
+            },
+            "seconds": 26.14324342319742
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 6994,
+              "accel1_energy": 5610,
+              "accel2_energy": 6696,
+              "accel3_energy": 5713,
+              "capped_energy": 0,
+              "energy": 28010,
+              "overshoot_energy": 0
+            },
+            "seconds": 34.15540353115648
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 20842,
+              "accel1_energy": 16694,
+              "accel2_energy": 19962,
+              "accel3_energy": 17006,
+              "capped_energy": 0,
+              "energy": 84068,
+              "overshoot_energy": 0
+            },
+            "seconds": 102.6808001131285
+          }
+        ]
+      }
+    },
+    "4": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 5.407262881984934,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 1184,
+              "accel1_energy": 951,
+              "accel2_energy": 1120,
+              "accel3_energy": 948,
+              "capped_energy": 0,
+              "energy": 4507,
+              "overshoot_energy": 0
+            },
+            "seconds": 5.400470690103248
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 11.768138580955565,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2389,
+              "accel1_energy": 1924,
+              "accel2_energy": 2270,
+              "accel3_energy": 1940,
+              "capped_energy": 0,
+              "energy": 9624,
+              "overshoot_energy": 0
+            },
+            "seconds": 11.761674460954964
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 41.288305283058435,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 8361,
+              "accel1_energy": 6767,
+              "accel2_energy": 8038,
+              "accel3_energy": 6811,
+              "capped_energy": 0,
+              "energy": 33795,
+              "overshoot_energy": 0
+            },
+            "seconds": 41.28041598200798
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 129.2689321830403,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 12548,
+              "accel1_energy": 10133,
+              "accel2_energy": 12079,
+              "accel3_energy": 10209,
+              "capped_energy": 0,
+              "energy": 50579,
+              "overshoot_energy": 0
+            },
+            "seconds": 61.77320128516294
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 13766,
+              "accel1_energy": 11077,
+              "accel2_energy": 13150,
+              "accel3_energy": 11127,
+              "capped_energy": 0,
+              "energy": 55293,
+              "overshoot_energy": 0
+            },
+            "seconds": 67.48721175990067
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 161.77729443693534,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 4844,
+              "accel1_energy": 3975,
+              "accel2_energy": 4706,
+              "accel3_energy": 4006,
+              "capped_energy": 0,
+              "energy": 19734,
+              "overshoot_energy": 0
+            },
+            "seconds": 24.13790264283307
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 6702,
+              "accel1_energy": 5448,
+              "accel2_energy": 6494,
+              "accel3_energy": 5520,
+              "capped_energy": 0,
+              "energy": 27262,
+              "overshoot_energy": 0
+            },
+            "seconds": 33.40741959703155
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 21148,
+              "accel1_energy": 16941,
+              "accel2_energy": 20210,
+              "accel3_energy": 17206,
+              "capped_energy": 0,
+              "energy": 85096,
+              "overshoot_energy": 0
+            },
+            "seconds": 104.22258928092197
+          }
+        ]
+      }
+    },
+    "8": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 8.716773215914145,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4",
+              "--pingpong"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 1836,
+              "accel1_energy": 1433,
+              "accel2_energy": 1717,
+              "accel3_energy": 1457,
+              "capped_energy": 0,
+              "energy": 7265,
+              "overshoot_energy": 0
+            },
+            "seconds": 8.710939564043656
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 13.284264197107404,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2926,
+              "accel1_energy": 2408,
+              "accel2_energy": 2813,
+              "accel3_energy": 2455,
+              "capped_energy": 0,
+              "energy": 11712,
+              "overshoot_energy": 0
+            },
+            "seconds": 13.277120536891744
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 42.86752794496715,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 10363,
+              "accel1_energy": 8658,
+              "accel2_energy": 10031,
+              "accel3_energy": 8673,
+              "capped_energy": 0,
+              "energy": 42309,
+              "overshoot_energy": 0
+            },
+            "seconds": 42.857065512100235
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 142.00078101200052,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 13177,
+              "accel1_energy": 10573,
+              "accel2_energy": 12598,
+              "accel3_energy": 10784,
+              "capped_energy": 0,
+              "energy": 53139,
+              "overshoot_energy": 0
+            },
+            "seconds": 65.12919991812669
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 15743,
+              "accel1_energy": 12535,
+              "accel2_energy": 15016,
+              "accel3_energy": 12899,
+              "capped_energy": 0,
+              "energy": 63250,
+              "overshoot_energy": 0
+            },
+            "seconds": 76.86170664220117
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 166.44445732794702,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 5866,
+              "accel1_energy": 4582,
+              "accel2_energy": 5510,
+              "accel3_energy": 4681,
+              "capped_energy": 0,
+              "energy": 23237,
+              "overshoot_energy": 0
+            },
+            "seconds": 28.446541304001585
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 6226,
+              "accel1_energy": 4997,
+              "accel2_energy": 5968,
+              "accel3_energy": 5155,
+              "capped_energy": 0,
+              "energy": 25247,
+              "overshoot_energy": 0
+            },
+            "seconds": 30.501954294042662
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 21898,
+              "accel1_energy": 17525,
+              "accel2_energy": 20780,
+              "accel3_energy": 17802,
+              "capped_energy": 0,
+              "energy": 87877,
+              "overshoot_energy": 0
+            },
+            "seconds": 107.4856917290017
+          }
+        ]
+      }
+    },
+    "16": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 12.324363176012412,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2497,
+              "accel1_energy": 1983,
+              "accel2_energy": 2374,
+              "accel3_energy": 2049,
+              "capped_energy": 0,
+              "energy": 10031,
+              "overshoot_energy": 0
+            },
+            "seconds": 12.318184653064236
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 12.56479232897982,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2905,
+              "accel1_energy": 2342,
+              "accel2_energy": 2741,
+              "accel3_energy": 2388,
+              "capped_energy": 0,
+              "energy": 11504,
+              "overshoot_energy": 0
+            },
+            "seconds": 12.558052761945873
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 48.63664865796454,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9920,
+              "accel1_energy": 8021,
+              "accel2_energy": 9489,
+              "accel3_energy": 8142,
+              "capped_energy": 0,
+              "energy": 40211,
+              "overshoot_energy": 0
+            },
+            "seconds": 48.627730565844104
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 184.38846787111834,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 16088,
+              "accel1_energy": 12815,
+              "accel2_energy": 15336,
+              "accel3_energy": 13146,
+              "capped_energy": 0,
+              "energy": 64659,
+              "overshoot_energy": 0
+            },
+            "seconds": 79.27037859288976
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 21596,
+              "accel1_energy": 17266,
+              "accel2_energy": 20576,
+              "accel3_energy": 17509,
+              "capped_energy": 0,
+              "energy": 86628,
+              "overshoot_energy": 0
+            },
+            "seconds": 105.1089380250778
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 183.19187310896814,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 7435,
+              "accel1_energy": 6598,
+              "accel2_energy": 7315,
+              "accel3_energy": 6394,
+              "capped_energy": 0,
+              "energy": 31091,
+              "overshoot_energy": 0
+            },
+            "seconds": 28.360179489012808
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9547,
+              "accel1_energy": 7663,
+              "accel2_energy": 9264,
+              "accel3_energy": 7867,
+              "capped_energy": 0,
+              "energy": 38825,
+              "overshoot_energy": 0
+            },
+            "seconds": 46.88675489090383
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 21871,
+              "accel1_energy": 17611,
+              "accel2_energy": 21035,
+              "accel3_energy": 18065,
+              "capped_energy": 0,
+              "energy": 88523,
+              "overshoot_energy": 0
+            },
+            "seconds": 107.93621178297326
+          }
+        ]
+      }
+    },
+    "32": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 7.813470729859546,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 1878,
+              "accel1_energy": 1555,
+              "accel2_energy": 1807,
+              "accel3_energy": 1618,
+              "capped_energy": 0,
+              "energy": 7448,
+              "overshoot_energy": 0
+            },
+            "seconds": 7.807862198911607
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 13.317859314847738,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2996,
+              "accel1_energy": 2443,
+              "accel2_energy": 2879,
+              "accel3_energy": 2518,
+              "capped_energy": 0,
+              "energy": 12264,
+              "overshoot_energy": 0
+            },
+            "seconds": 13.31029790895991
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 48.755790050840005,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9842,
+              "accel1_energy": 7969,
+              "accel2_energy": 9466,
+              "accel3_energy": 8160,
+              "capped_energy": 0,
+              "energy": 40043,
+              "overshoot_energy": 0
+            },
+            "seconds": 48.743751463945955
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 155.69101427611895,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 20965,
+              "accel1_energy": 18123,
+              "accel2_energy": 20170,
+              "accel3_energy": 18492,
+              "capped_energy": 0,
+              "energy": 86314,
+              "overshoot_energy": 0
+            },
+            "seconds": 68.79320080205798
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 17550,
+              "accel1_energy": 14150,
+              "accel2_energy": 16779,
+              "accel3_energy": 14366,
+              "capped_energy": 0,
+              "energy": 71433,
+              "overshoot_energy": 0
+            },
+            "seconds": 86.88819033582695
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 186.80736486287788,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 8473,
+              "accel1_energy": 7102,
+              "accel2_energy": 8647,
+              "accel3_energy": 7435,
+              "capped_energy": 0,
+              "energy": 35569,
+              "overshoot_energy": 0
+            },
+            "seconds": 33.109447832917795
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9067,
+              "accel1_energy": 7201,
+              "accel2_energy": 8607,
+              "accel3_energy": 7366,
+              "capped_energy": 0,
+              "energy": 36394,
+              "overshoot_energy": 0
+            },
+            "seconds": 44.030307974200696
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 28522,
+              "accel1_energy": 23954,
+              "accel2_energy": 27565,
+              "accel3_energy": 24558,
+              "capped_energy": 0,
+              "energy": 115343,
+              "overshoot_energy": 0
+            },
+            "seconds": 109.65856277407147
+          }
+        ]
+      }
+    },
+    "64": {
+      "mpi": {
+        "status": "ok",
+        "seconds": 9.315073959995061,
+        "invocations": [
+          {
+            "label": "mpibench",
+            "args": [
+              "--ranks-per-node",
+              "4"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 2367,
+              "accel1_energy": 1935,
+              "accel2_energy": 2237,
+              "accel3_energy": 2017,
+              "capped_energy": 0,
+              "energy": 9637,
+              "overshoot_energy": 0
+            },
+            "seconds": 9.308335567824543
+          }
+        ]
+      },
+      "spmv": {
+        "status": "ok",
+        "seconds": 17.679760108003393,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-formats",
+              "csr-csr"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 3866,
+              "accel1_energy": 3160,
+              "accel2_energy": 3701,
+              "accel3_energy": 3231,
+              "capped_energy": 0,
+              "energy": 15719,
+              "overshoot_energy": 0
+            },
+            "seconds": 17.673174203839153
+          }
+        ]
+      },
+      "spgemm": {
+        "status": "ok",
+        "seconds": 47.47505001886748,
+        "invocations": [
+          {
+            "label": "stencil",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-operations",
+              "spgemm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 11426,
+              "accel1_energy": 9381,
+              "accel2_energy": 11045,
+              "accel3_energy": 9789,
+              "capped_energy": 0,
+              "energy": 45948,
+              "overshoot_energy": 0
+            },
+            "seconds": 47.46618393412791
+          }
+        ]
+      },
+      "solver": {
+        "status": "ok",
+        "seconds": 157.83858664799482,
+        "invocations": [
+          {
+            "label": "cg",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "cg"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 19754,
+              "accel1_energy": 17460,
+              "accel2_energy": 19334,
+              "accel3_energy": 17872,
+              "capped_energy": 0,
+              "energy": 81992,
+              "overshoot_energy": 0
+            },
+            "seconds": 66.34126872406341
+          },
+          {
+            "label": "gmres",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "schwarz-jacobi",
+              "-rel_res_goal",
+              "1e-10",
+              "-max_iters",
+              "1000",
+              "-rhs_generation",
+              "sinus",
+              "-initial_guess_generation",
+              "0",
+              "-solvers",
+              "gmres"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 30763,
+              "accel1_energy": 26615,
+              "accel2_energy": 29335,
+              "accel3_energy": 27469,
+              "capped_energy": 0,
+              "energy": 126484,
+              "overshoot_energy": 0
+            },
+            "seconds": 91.48673569504172
+          }
+        ]
+      },
+      "preconditioner": {
+        "status": "ok",
+        "seconds": 203.73382565798238,
+        "invocations": [
+          {
+            "label": "mg-pgm",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pgm"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9696,
+              "accel1_energy": 8033,
+              "accel2_energy": 9304,
+              "accel3_energy": 7994,
+              "capped_energy": 0,
+              "energy": 40269,
+              "overshoot_energy": 0
+            },
+            "seconds": 37.553456561872736
+          },
+          {
+            "label": "mg-uniform",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-uniform"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 9838,
+              "accel1_energy": 8071,
+              "accel2_energy": 9528,
+              "accel3_energy": 8386,
+              "capped_energy": 0,
+              "energy": 40060,
+              "overshoot_energy": 0
+            },
+            "seconds": 39.88842286495492
+          },
+          {
+            "label": "mg-pmis",
+            "args": [
+              "-executor",
+              "hip",
+              "-warmup",
+              "1",
+              "-repetitions",
+              "5",
+              "-gpu_timer",
+              "-repetition_growth_factor",
+              "1",
+              "-timer_method",
+              "median",
+              "-seed",
+              "42",
+              "-detailed=false",
+              "-preconditioners",
+              "mg-pmis"
+            ],
+            "status": "ok",
+            "exit_code": 0,
+            "reason": null,
+            "failures": [],
+            "energy_j": {
+              "accel0_energy": 32044,
+              "accel1_energy": 26548,
+              "accel2_energy": 30717,
+              "accel3_energy": 27491,
+              "capped_energy": 0,
+              "energy": 130789,
+              "overshoot_energy": 0
+            },
+            "seconds": 126.28169156890363
+          }
+        ]
+      }
+    }
+  },
+  "build": {
+    "configured": true,
+    "fresh": true,
+    "seconds": 296.6317408711184,
+    "cmake_cache": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CXX_COMPILER": "/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn/bin/g++",
+      "CMAKE_CXX_FLAGS": "",
+      "CMAKE_CXX_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+      "CMAKE_CXX_FLAGS_COVERAGE": "-g -O0 --coverage",
+      "CMAKE_CXX_FLAGS_DEBUG": "-g",
+      "CMAKE_CXX_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+      "CMAKE_CXX_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+      "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+      "CMAKE_CXX_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+      "CMAKE_CXX_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+      "CMAKE_C_COMPILER": "/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn/bin/gcc",
+      "CMAKE_EXE_LINKER_FLAGS": "",
+      "CMAKE_EXE_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_EXE_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_EXE_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_HIP_COMPILER": "/user-environment/env/default/bin/clang++",
+      "CMAKE_HIP_FLAGS": "--gcc-toolchain=/user-environment/linux-zen3/gcc-13.4.0-elkcnvsf7vgij5svtegpkqecv6hyswzn",
+      "CMAKE_HIP_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+      "CMAKE_HIP_FLAGS_COVERAGE": "-g -O0 --coverage",
+      "CMAKE_HIP_FLAGS_DEBUG": "-g -O",
+      "CMAKE_HIP_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+      "CMAKE_HIP_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+      "CMAKE_HIP_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_HIP_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+      "CMAKE_HIP_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+      "CMAKE_HIP_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+      "CMAKE_MODULE_LINKER_FLAGS": "",
+      "CMAKE_MODULE_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_MODULE_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_SHARED_LINKER_FLAGS": "",
+      "CMAKE_SHARED_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_SHARED_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_STATIC_LINKER_FLAGS": "",
+      "CMAKE_STATIC_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_STATIC_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "GINKGO_BENCHMARK_ENABLE_TUNING": "OFF",
+      "GINKGO_BUILD_BENCHMARKS": "ON",
+      "GINKGO_BUILD_CUDA": "OFF",
+      "GINKGO_BUILD_DOC": "OFF",
+      "GINKGO_BUILD_EXAMPLES": "OFF",
+      "GINKGO_BUILD_HIP": "ON",
+      "GINKGO_BUILD_MPI": "ON",
+      "GINKGO_BUILD_OMP": "ON",
+      "GINKGO_BUILD_PAPI_SDE": "OFF",
+      "GINKGO_BUILD_REFERENCE": "ON",
+      "GINKGO_BUILD_SYCL": "OFF",
+      "GINKGO_BUILD_TESTS": "OFF",
+      "GINKGO_BUILD_UMPIRE": "OFF",
+      "GINKGO_CHECK_CIRCULAR_DEPS": "OFF",
+      "GINKGO_CI_TEST_OMP_PARALLELISM": "4",
+      "GINKGO_CONFIG_LOG_DETAILED": "OFF",
+      "GINKGO_CUDA_ARCHITECTURES": "Auto",
+      "GINKGO_DEVEL_TOOLS": "OFF",
+      "GINKGO_DPCPP_SINGLE_MODE": "OFF",
+      "GINKGO_ENABLE_BFLOAT16": "OFF",
+      "GINKGO_ENABLE_HALF": "OFF",
+      "GINKGO_EXTENSION_KOKKOS_CHECK_TYPE_ALIGNMENT": "ON",
+      "GINKGO_FAST_TESTS": "OFF",
+      "GINKGO_FORCE_GPU_AWARE_MPI": "ON",
+      "GINKGO_HIP_AMD_UNSAFE_ATOMIC": "ON",
+      "GINKGO_INSTALL_RPATH": "ON",
+      "GINKGO_INSTALL_RPATH_DEPENDENCIES": "OFF",
+      "GINKGO_INSTALL_RPATH_ORIGIN": "ON",
+      "GINKGO_JACOBI_FULL_OPTIMIZATIONS": "OFF",
+      "GINKGO_MIXED_PRECISION": "OFF",
+      "GINKGO_SKIP_DEPENDENCY_UPDATE": "ON",
+      "GINKGO_SPLIT_TEMPLATE_INSTANTIATIONS": "ON",
+      "GINKGO_TEST_NONDEFAULT_STREAM": "OFF",
+      "GINKGO_VERBOSE_LEVEL": "1",
+      "GINKGO_WITH_CCACHE": "ON",
+      "GINKGO_WITH_CLANG_TIDY": "OFF",
+      "GINKGO_WITH_IWYU": "OFF"
+    }
+  },
+  "mpibench_build": {},
+  "pm_counters": {
+    "accel0_energy": "509586624 J 1533299649317 us",
+    "accel0_power": "199 W 1533299649317 us",
+    "accel0_power_cap": "0 W",
+    "accel1_energy": "440963263 J 1533299649317 us",
+    "accel1_power": "156 W 1533299649317 us",
+    "accel1_power_cap": "0 W",
+    "accel2_energy": "472857234 J 1533299649317 us",
+    "accel2_power": "188 W 1533299649317 us",
+    "accel2_power_cap": "0 W",
+    "accel3_energy": "435901209 J 1533299649317 us",
+    "accel3_power": "175 W 1533299649317 us",
+    "accel3_power_cap": "0 W",
+    "capped_energy": "15782591 J 1533299649317 us",
+    "energy": "2061218555 J 1533299649317 us",
+    "freshness": "11841923",
+    "generation": "6",
+    "overshoot": "19969",
+    "overshoot_energy": "640504 J 1533299649317 us",
+    "power": "810 W 1533299649317 us",
+    "power_cap": "2894 W",
+    "raw_scan_hz": "10",
+    "startup": "1794992327577186",
+    "version": "3"
+  },
+  "ci": {
+    "job_id": 18686813158,
+    "job_url": "https://gitlab.com/cscs-ci/ci-testing/webhook-ci/mirrors/5475236486706868/8339430553009009/-/jobs/18686813158",
+    "pipeline_id": 3159295790,
+    "pipeline_url": "https://gitlab.com/cscs-ci/ci-testing/webhook-ci/mirrors/5475236486706868/8339430553009009/-/pipelines/3159295790"
+  }
+}
