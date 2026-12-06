@@ -1,0 +1,1 @@
+[{"size": 536870912, "stencil": "7pt", "comm_pattern": "stencil", "optimal": {"spmv": "csr-csr"}, "sparse_blas": {"spgemm": {"time": 2.855282274, "repetitions": 5, "repetition_times": [3.359615743, 2.713281652, 3.091840995, 2.760365515, 2.855282274], "nonzeros_out": 13406443983, "completed": true}}, "rows": 537367797, "cols": 537367797, "nonzeros": 3757608765}]
