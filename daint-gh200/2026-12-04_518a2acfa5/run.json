@@ -1,0 +1,4172 @@
+{
+  "machine": "daint-gh200",
+  "node": "nid006333",
+  "gpu": {
+    "gpu": "NVIDIA GH200 120GB",
+    "driver": "595.91.07",
+    "clocks": {
+      "sm_mhz": 345,
+      "mem_mhz": 2619,
+      "max_sm_mhz": 1980,
+      "max_mem_mhz": 2619,
+      "power_limit_w": 900.0
+    },
+    "binding": {
+      "srun": [
+        "srun",
+        "--ntasks=1",
+        "--gpus-per-task=1",
+        "--cpus-per-task=72",
+        "--cpu-bind=cores",
+        "--export=ALL,OMP_NUM_THREADS=64"
+      ],
+      "visible_devices": "0",
+      "cpus": "0-71"
+    }
+  },
+  "toolchain": {
+    "g++": "g++ (Spack GCC) 14.3.0",
+    "cuda": "Build cuda_13.1.r13.1/compiler.37061995_0",
+    "cmake": "cmake version 3.31.11"
+  },
+  "uenv": "prgenv-gnu/26.3:v1",
+  "cmake_cache": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_COMPILER": "/user-environment/env/default/bin/nvcc",
+    "CMAKE_CUDA_FLAGS": "",
+    "CMAKE_CUDA_FLAGS_DEBUG": "-g",
+    "CMAKE_CUDA_FLAGS_MINSIZEREL": "-O1 -DNDEBUG",
+    "CMAKE_CUDA_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CUDA_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+    "CMAKE_CUDA_HOST_COMPILER": "g++",
+    "CMAKE_CXX_COMPILER": "/user-environment/env/default/bin/g++",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+    "CMAKE_CXX_FLAGS_COVERAGE": "-g -O0 --coverage",
+    "CMAKE_CXX_FLAGS_DEBUG": "-g",
+    "CMAKE_CXX_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+    "CMAKE_CXX_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+    "CMAKE_CXX_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+    "CMAKE_CXX_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+    "CMAKE_C_COMPILER": "gcc",
+    "CMAKE_EXE_LINKER_FLAGS": "",
+    "CMAKE_EXE_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_EXE_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_EXE_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_HIP_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+    "CMAKE_HIP_FLAGS_COVERAGE": "-g -O0 --coverage",
+    "CMAKE_HIP_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+    "CMAKE_HIP_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+    "CMAKE_HIP_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+    "CMAKE_MODULE_LINKER_FLAGS": "",
+    "CMAKE_MODULE_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_MODULE_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_SHARED_LINKER_FLAGS": "",
+    "CMAKE_SHARED_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_SHARED_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "CMAKE_STATIC_LINKER_FLAGS": "",
+    "CMAKE_STATIC_LINKER_FLAGS_DEBUG": "",
+    "CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL": "",
+    "CMAKE_STATIC_LINKER_FLAGS_RELEASE": "",
+    "CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO": "",
+    "GINKGO_BENCHMARK_ENABLE_TUNING": "OFF",
+    "GINKGO_BUILD_BENCHMARKS": "ON",
+    "GINKGO_BUILD_CUDA": "ON",
+    "GINKGO_BUILD_DOC": "OFF",
+    "GINKGO_BUILD_EXAMPLES": "OFF",
+    "GINKGO_BUILD_HIP": "OFF",
+    "GINKGO_BUILD_MPI": "OFF",
+    "GINKGO_BUILD_OMP": "ON",
+    "GINKGO_BUILD_PAPI_SDE": "OFF",
+    "GINKGO_BUILD_REFERENCE": "ON",
+    "GINKGO_BUILD_SYCL": "OFF",
+    "GINKGO_BUILD_TESTS": "OFF",
+    "GINKGO_BUILD_UMPIRE": "OFF",
+    "GINKGO_CHECK_CIRCULAR_DEPS": "OFF",
+    "GINKGO_CI_TEST_OMP_PARALLELISM": "4",
+    "GINKGO_CONFIG_LOG_DETAILED": "OFF",
+    "GINKGO_CUDA_ARCHITECTURES": "90",
+    "GINKGO_DEVEL_TOOLS": "OFF",
+    "GINKGO_DPCPP_SINGLE_MODE": "OFF",
+    "GINKGO_ENABLE_BFLOAT16": "OFF",
+    "GINKGO_ENABLE_HALF": "OFF",
+    "GINKGO_EXTENSION_KOKKOS_CHECK_TYPE_ALIGNMENT": "ON",
+    "GINKGO_FAST_TESTS": "OFF",
+    "GINKGO_FORCE_GPU_AWARE_MPI": "OFF",
+    "GINKGO_HIP_AMD_UNSAFE_ATOMIC": "ON",
+    "GINKGO_INSTALL_RPATH": "ON",
+    "GINKGO_INSTALL_RPATH_DEPENDENCIES": "OFF",
+    "GINKGO_INSTALL_RPATH_ORIGIN": "ON",
+    "GINKGO_JACOBI_FULL_OPTIMIZATIONS": "OFF",
+    "GINKGO_MIXED_PRECISION": "OFF",
+    "GINKGO_SKIP_DEPENDENCY_UPDATE": "ON",
+    "GINKGO_SPLIT_TEMPLATE_INSTANTIATIONS": "ON",
+    "GINKGO_TEST_NONDEFAULT_STREAM": "OFF",
+    "GINKGO_VERBOSE_LEVEL": "1",
+    "GINKGO_WITH_CCACHE": "ON",
+    "GINKGO_WITH_CLANG_TIDY": "OFF",
+    "GINKGO_WITH_IWYU": "OFF"
+  },
+  "ginkgo": {
+    "commit": "518a2acfa5649cc51fc4ab89d70cac0c6a8a46a1",
+    "commit_date": "2026-12-04",
+    "develop_base": "518a2acfa5649cc51fc4ab89d70cac0c6a8a46a1",
+    "ref": "origin/develop"
+  },
+  "dataset_version": "2",
+  "script_version": "f633a5e5351e48258fd0ac8bb12aa8f789c10e2b",
+  "started": "2026-12-07T13:30:14+00:00",
+  "finished": "2026-12-07T14:22:23+00:00",
+  "groups": {
+    "blas": {
+      "status": "ok",
+      "seconds": 3.0810164930298924,
+      "invocations": [
+        {
+          "label": "vectors",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "3",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-operations",
+            "copy,dot,norm,axpy"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 365,
+            "accel1_energy": 299,
+            "accel2_energy": 277,
+            "accel3_energy": 312,
+            "cpu0_energy": 146,
+            "cpu1_energy": 108,
+            "cpu2_energy": 150,
+            "cpu3_energy": 102,
+            "cpu_energy": 506,
+            "energy": 2104
+          },
+          "seconds": 3.07648692606017
+        }
+      ]
+    },
+    "spmv": {
+      "status": "ok",
+      "seconds": 217.43762650084682,
+      "invocations": [
+        {
+          "label": "ecology2",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/ecology2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 354,
+            "accel1_energy": 244,
+            "accel2_energy": 225,
+            "accel3_energy": 249,
+            "cpu0_energy": 116,
+            "cpu1_energy": 89,
+            "cpu2_energy": 119,
+            "cpu3_energy": 82,
+            "cpu_energy": 406,
+            "energy": 1753
+          },
+          "seconds": 2.427961756940931
+        },
+        {
+          "label": "TSOPF_RS_b2383_c1",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/TSOPF_RS_b2383_c1.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 351,
+            "accel1_energy": 253,
+            "accel2_energy": 232,
+            "accel3_energy": 259,
+            "cpu0_energy": 121,
+            "cpu1_energy": 94,
+            "cpu2_energy": 126,
+            "cpu3_energy": 88,
+            "cpu_energy": 429,
+            "energy": 1817
+          },
+          "seconds": 2.7221958260051906
+        },
+        {
+          "label": "audikw1",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/audikw1.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 948,
+            "accel1_energy": 665,
+            "accel2_energy": 613,
+            "accel3_energy": 676,
+            "cpu0_energy": 337,
+            "cpu1_energy": 243,
+            "cpu2_energy": 324,
+            "cpu3_energy": 227,
+            "cpu_energy": 1131,
+            "energy": 4820
+          },
+          "seconds": 6.676249137846753
+        },
+        {
+          "label": "USA-road-d.USA",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/USA-road-d.USA.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 808,
+            "accel1_energy": 556,
+            "accel2_energy": 509,
+            "accel3_energy": 568,
+            "cpu0_energy": 279,
+            "cpu1_energy": 202,
+            "cpu2_energy": 272,
+            "cpu3_energy": 188,
+            "cpu_energy": 941,
+            "energy": 4032
+          },
+          "seconds": 5.775264256168157
+        },
+        {
+          "label": "soc-LiveJournal1",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/soc-LiveJournal1.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 807,
+            "accel1_energy": 575,
+            "accel2_energy": 529,
+            "accel3_energy": 589,
+            "cpu0_energy": 288,
+            "cpu1_energy": 206,
+            "cpu2_energy": 281,
+            "cpu3_energy": 203,
+            "cpu_energy": 978,
+            "energy": 4137
+          },
+          "seconds": 5.925582254072651
+        },
+        {
+          "label": "cage15",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/cage15.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1040,
+            "accel1_energy": 738,
+            "accel2_energy": 676,
+            "accel3_energy": 757,
+            "cpu0_energy": 379,
+            "cpu1_energy": 271,
+            "cpu2_energy": 360,
+            "cpu3_energy": 251,
+            "cpu_energy": 1261,
+            "energy": 5329
+          },
+          "seconds": 7.728792577981949
+        },
+        {
+          "label": "kron_g500-logn21",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/kron_g500-logn21.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1821,
+            "accel1_energy": 1271,
+            "accel2_energy": 1167,
+            "accel3_energy": 1298,
+            "cpu0_energy": 649,
+            "cpu1_energy": 461,
+            "cpu2_energy": 626,
+            "cpu3_energy": 434,
+            "cpu_energy": 2170,
+            "energy": 9224
+          },
+          "seconds": 13.032999865012243
+        },
+        {
+          "label": "com-Orkut",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/com-Orkut.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 2246,
+            "accel1_energy": 1568,
+            "accel2_energy": 1445,
+            "accel3_energy": 1608,
+            "cpu0_energy": 809,
+            "cpu1_energy": 574,
+            "cpu2_energy": 771,
+            "cpu3_energy": 539,
+            "cpu_energy": 2693,
+            "energy": 11424
+          },
+          "seconds": 16.188616897910833
+        },
+        {
+          "label": "nlpkkt240",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid,sellp",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/nlpkkt240.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 7094,
+            "accel1_energy": 4980,
+            "accel2_energy": 4571,
+            "accel3_energy": 5077,
+            "cpu0_energy": 2612,
+            "cpu1_energy": 1790,
+            "cpu2_energy": 2446,
+            "cpu3_energy": 1711,
+            "cpu_energy": 8559,
+            "energy": 36085
+          },
+          "seconds": 51.27607011492364
+        },
+        {
+          "label": "twitter-2010",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-formats",
+            "csr,coo,hybrid",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/spmv/twitter-2010.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 14687,
+            "accel1_energy": 10241,
+            "accel2_energy": 9398,
+            "accel3_energy": 10470,
+            "cpu0_energy": 5329,
+            "cpu1_energy": 3700,
+            "cpu2_energy": 5076,
+            "cpu3_energy": 3506,
+            "cpu_energy": 17611,
+            "energy": 74362
+          },
+          "seconds": 105.67299054190516
+        }
+      ]
+    },
+    "spgemm": {
+      "status": "ok",
+      "seconds": 11.462848573923111,
+      "invocations": [
+        {
+          "label": "poisson_p1",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-operations",
+            "spgemm",
+            "-spgemm_mode",
+            "normal",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/poisson_p1.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1123,
+            "accel1_energy": 663,
+            "accel2_energy": 609,
+            "accel3_energy": 674,
+            "cpu0_energy": 329,
+            "cpu1_energy": 245,
+            "cpu2_energy": 328,
+            "cpu3_energy": 223,
+            "cpu_energy": 1125,
+            "energy": 4972
+          },
+          "seconds": 6.682598399929702
+        },
+        {
+          "label": "elasticity_p2_graded",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-operations",
+            "spgemm",
+            "-spgemm_mode",
+            "normal",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2_graded.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 882,
+            "accel1_energy": 465,
+            "accel2_energy": 426,
+            "accel3_energy": 472,
+            "cpu0_energy": 228,
+            "cpu1_energy": 167,
+            "cpu2_energy": 231,
+            "cpu3_energy": 158,
+            "cpu_energy": 784,
+            "energy": 3578
+          },
+          "seconds": 4.774359365925193
+        }
+      ]
+    },
+    "solver": {
+      "status": "ok",
+      "seconds": 73.95621611992829,
+      "invocations": [
+        {
+          "label": "mgs",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-preconditioners",
+            "jacobi",
+            "-jacobi_max_block_size",
+            "1",
+            "-rel_res_goal",
+            "1e-10",
+            "-max_iters",
+            "1000",
+            "-rhs_generation",
+            "sinus",
+            "-initial_guess_generation",
+            "0",
+            "-solvers",
+            "cg,bicgstab,gmres,ir",
+            "-gmres_ortho_method",
+            "mgs"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 12540,
+            "accel1_energy": 3029,
+            "accel2_energy": 2770,
+            "accel3_energy": 3087,
+            "cpu0_energy": 1516,
+            "cpu1_energy": 1114,
+            "cpu2_energy": 1483,
+            "cpu3_energy": 1029,
+            "cpu_energy": 5142,
+            "energy": 31222
+          },
+          "seconds": 31.15786872105673
+        },
+        {
+          "label": "cgs",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-preconditioners",
+            "jacobi",
+            "-jacobi_max_block_size",
+            "1",
+            "-rel_res_goal",
+            "1e-10",
+            "-max_iters",
+            "1000",
+            "-rhs_generation",
+            "sinus",
+            "-initial_guess_generation",
+            "0",
+            "-solvers",
+            "gmres",
+            "-gmres_ortho_method",
+            "cgs"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 5268,
+            "accel1_energy": 1674,
+            "accel2_energy": 1538,
+            "accel3_energy": 1707,
+            "cpu0_energy": 860,
+            "cpu1_energy": 618,
+            "cpu2_energy": 821,
+            "cpu3_energy": 572,
+            "cpu_energy": 2871,
+            "energy": 15420
+          },
+          "seconds": 17.39069551602006
+        },
+        {
+          "label": "cgs2",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-preconditioners",
+            "jacobi",
+            "-jacobi_max_block_size",
+            "1",
+            "-rel_res_goal",
+            "1e-10",
+            "-max_iters",
+            "1000",
+            "-rhs_generation",
+            "sinus",
+            "-initial_guess_generation",
+            "0",
+            "-solvers",
+            "gmres",
+            "-gmres_ortho_method",
+            "cgs2"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 8601,
+            "accel1_energy": 2465,
+            "accel2_energy": 2255,
+            "accel3_energy": 2522,
+            "cpu0_energy": 1250,
+            "cpu1_energy": 910,
+            "cpu2_energy": 1206,
+            "cpu3_energy": 846,
+            "cpu_energy": 4212,
+            "energy": 23576
+          },
+          "seconds": 25.398659660015255
+        }
+      ]
+    },
+    "preconditioner": {
+      "status": "ok",
+      "seconds": 398.51462441310287,
+      "invocations": [
+        {
+          "label": "porous_pressure/jacobi",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "jacobi",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1266,
+            "accel1_energy": 741,
+            "accel2_energy": 680,
+            "accel3_energy": 759,
+            "cpu0_energy": 376,
+            "cpu1_energy": 268,
+            "cpu2_energy": 363,
+            "cpu3_energy": 252,
+            "cpu_energy": 1259,
+            "energy": 5435
+          },
+          "seconds": 7.537760222097859
+        },
+        {
+          "label": "porous_pressure/ilu",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 807,
+            "accel1_energy": 518,
+            "accel2_energy": 472,
+            "accel3_energy": 524,
+            "cpu0_energy": 260,
+            "cpu1_energy": 190,
+            "cpu2_energy": 253,
+            "cpu3_energy": 177,
+            "cpu_energy": 880,
+            "energy": 3866
+          },
+          "seconds": 5.323352302890271
+        },
+        {
+          "label": "porous_pressure/ilu-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1099,
+            "accel1_energy": 651,
+            "accel2_energy": 596,
+            "accel3_energy": 662,
+            "cpu0_energy": 324,
+            "cpu1_energy": 237,
+            "cpu2_energy": 324,
+            "cpu3_energy": 219,
+            "cpu_energy": 1104,
+            "energy": 4859
+          },
+          "seconds": 6.676458039088175
+        },
+        {
+          "label": "porous_pressure/ic",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1019,
+            "accel1_energy": 675,
+            "accel2_energy": 617,
+            "accel3_energy": 686,
+            "cpu0_energy": 332,
+            "cpu1_energy": 246,
+            "cpu2_energy": 337,
+            "cpu3_energy": 228,
+            "cpu_energy": 1143,
+            "energy": 4925
+          },
+          "seconds": 6.876317225862294
+        },
+        {
+          "label": "porous_pressure/ic-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1077,
+            "accel1_energy": 628,
+            "accel2_energy": 574,
+            "accel3_energy": 636,
+            "cpu0_energy": 310,
+            "cpu1_energy": 224,
+            "cpu2_energy": 309,
+            "cpu3_energy": 213,
+            "cpu_energy": 1056,
+            "energy": 4694
+          },
+          "seconds": 6.430258671985939
+        },
+        {
+          "label": "porous_pressure/spd-isai",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "spd-isai",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 878,
+            "accel1_energy": 510,
+            "accel2_energy": 468,
+            "accel3_energy": 516,
+            "cpu0_energy": 252,
+            "cpu1_energy": 187,
+            "cpu2_energy": 253,
+            "cpu3_energy": 171,
+            "cpu_energy": 863,
+            "energy": 3922
+          },
+          "seconds": 5.274292424088344
+        },
+        {
+          "label": "porous_pressure/mg-pgm",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pgm",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 941,
+            "accel1_energy": 543,
+            "accel2_energy": 497,
+            "accel3_energy": 551,
+            "cpu0_energy": 270,
+            "cpu1_energy": 197,
+            "cpu2_energy": 267,
+            "cpu3_energy": 184,
+            "cpu_energy": 918,
+            "energy": 4057
+          },
+          "seconds": 5.625847342889756
+        },
+        {
+          "label": "porous_pressure/mg-pmis",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pmis",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 893,
+            "accel1_energy": 545,
+            "accel2_energy": 499,
+            "accel3_energy": 553,
+            "cpu0_energy": 271,
+            "cpu1_energy": 198,
+            "cpu2_energy": 267,
+            "cpu3_energy": 185,
+            "cpu_energy": 921,
+            "energy": 4040
+          },
+          "seconds": 5.5747851899359375
+        },
+        {
+          "label": "porous_pressure/mg-uniform",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-uniform",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/porous_pressure.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1114,
+            "accel1_energy": 699,
+            "accel2_energy": 641,
+            "accel3_energy": 712,
+            "cpu0_energy": 353,
+            "cpu1_energy": 253,
+            "cpu2_energy": 345,
+            "cpu3_energy": 237,
+            "cpu_energy": 1188,
+            "energy": 5154
+          },
+          "seconds": 7.22742790915072
+        },
+        {
+          "label": "anisotropic_heat/jacobi",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "jacobi",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1141,
+            "accel1_energy": 1656,
+            "accel2_energy": 1053,
+            "accel3_energy": 1169,
+            "cpu0_energy": 527,
+            "cpu1_energy": 439,
+            "cpu2_energy": 569,
+            "cpu3_energy": 389,
+            "cpu_energy": 1924,
+            "energy": 8280
+          },
+          "seconds": 11.787243911996484
+        },
+        {
+          "label": "anisotropic_heat/ilu",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 2403,
+            "accel1_energy": 1277,
+            "accel2_energy": 1066,
+            "accel3_energy": 1184,
+            "cpu0_energy": 562,
+            "cpu1_energy": 424,
+            "cpu2_energy": 576,
+            "cpu3_energy": 392,
+            "cpu_energy": 1954,
+            "energy": 9335
+          },
+          "seconds": 11.983763066120446
+        },
+        {
+          "label": "anisotropic_heat/ilu-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 4627,
+            "accel1_energy": 2109,
+            "accel2_energy": 1929,
+            "accel3_energy": 2145,
+            "cpu0_energy": 1012,
+            "cpu1_energy": 764,
+            "cpu2_energy": 1044,
+            "cpu3_energy": 715,
+            "cpu_energy": 3535,
+            "energy": 16798
+          },
+          "seconds": 21.793332776986063
+        },
+        {
+          "label": "anisotropic_heat/ic",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 2779,
+            "accel1_energy": 1364,
+            "accel2_energy": 1249,
+            "accel3_energy": 1398,
+            "cpu0_energy": 658,
+            "cpu1_energy": 496,
+            "cpu2_energy": 674,
+            "cpu3_energy": 467,
+            "cpu_energy": 2295,
+            "energy": 10766
+          },
+          "seconds": 14.035205834079534
+        },
+        {
+          "label": "anisotropic_heat/ic-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 6242,
+            "accel1_energy": 2731,
+            "accel2_energy": 2504,
+            "accel3_energy": 2786,
+            "cpu0_energy": 1318,
+            "cpu1_energy": 982,
+            "cpu2_energy": 1347,
+            "cpu3_energy": 938,
+            "cpu_energy": 4585,
+            "energy": 22024
+          },
+          "seconds": 27.950354928150773
+        },
+        {
+          "label": "anisotropic_heat/spd-isai",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "spd-isai",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 995,
+            "accel1_energy": 568,
+            "accel2_energy": 523,
+            "accel3_energy": 582,
+            "cpu0_energy": 288,
+            "cpu1_energy": 208,
+            "cpu2_energy": 282,
+            "cpu3_energy": 198,
+            "cpu_energy": 976,
+            "energy": 4364
+          },
+          "seconds": 5.878114941995591
+        },
+        {
+          "label": "anisotropic_heat/mg-pgm",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pgm",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 870,
+            "accel1_energy": 506,
+            "accel2_energy": 464,
+            "accel3_energy": 516,
+            "cpu0_energy": 258,
+            "cpu1_energy": 186,
+            "cpu2_energy": 251,
+            "cpu3_energy": 173,
+            "cpu_energy": 868,
+            "energy": 3784
+          },
+          "seconds": 5.424787071999162
+        },
+        {
+          "label": "anisotropic_heat/mg-pmis",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pmis",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 959,
+            "accel1_energy": 569,
+            "accel2_energy": 520,
+            "accel3_energy": 575,
+            "cpu0_energy": 284,
+            "cpu1_energy": 206,
+            "cpu2_energy": 281,
+            "cpu3_energy": 190,
+            "cpu_energy": 961,
+            "energy": 4245
+          },
+          "seconds": 5.6251999970991164
+        },
+        {
+          "label": "anisotropic_heat/mg-uniform",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-uniform",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/anisotropic_heat.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1173,
+            "accel1_energy": 742,
+            "accel2_energy": 675,
+            "accel3_energy": 756,
+            "cpu0_energy": 373,
+            "cpu1_energy": 268,
+            "cpu2_energy": 366,
+            "cpu3_energy": 255,
+            "cpu_energy": 1262,
+            "energy": 5428
+          },
+          "seconds": 7.726867715129629
+        },
+        {
+          "label": "elasticity_p2/jacobi",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "jacobi",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 759,
+            "accel1_energy": 536,
+            "accel2_energy": 490,
+            "accel3_energy": 544,
+            "cpu0_energy": 273,
+            "cpu1_energy": 193,
+            "cpu2_energy": 269,
+            "cpu3_energy": 183,
+            "cpu_energy": 918,
+            "energy": 3852
+          },
+          "seconds": 5.279410698916763
+        },
+        {
+          "label": "elasticity_p2/ilu",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 731,
+            "accel1_energy": 480,
+            "accel2_energy": 445,
+            "accel3_energy": 493,
+            "cpu0_energy": 241,
+            "cpu1_energy": 172,
+            "cpu2_energy": 239,
+            "cpu3_energy": 165,
+            "cpu_energy": 817,
+            "energy": 3593
+          },
+          "seconds": 5.124551917891949
+        },
+        {
+          "label": "elasticity_p2/ilu-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1198,
+            "accel1_energy": 759,
+            "accel2_energy": 693,
+            "accel3_energy": 772,
+            "cpu0_energy": 370,
+            "cpu1_energy": 279,
+            "cpu2_energy": 378,
+            "cpu3_energy": 255,
+            "cpu_energy": 1282,
+            "energy": 5594
+          },
+          "seconds": 7.72774802101776
+        },
+        {
+          "label": "elasticity_p2/ic",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1006,
+            "accel1_energy": 676,
+            "accel2_energy": 623,
+            "accel3_energy": 691,
+            "cpu0_energy": 327,
+            "cpu1_energy": 245,
+            "cpu2_energy": 332,
+            "cpu3_energy": 231,
+            "cpu_energy": 1135,
+            "energy": 4923
+          },
+          "seconds": 6.926217447035015
+        },
+        {
+          "label": "elasticity_p2/ic-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 945,
+            "accel1_energy": 552,
+            "accel2_energy": 506,
+            "accel3_energy": 563,
+            "cpu0_energy": 273,
+            "cpu1_energy": 201,
+            "cpu2_energy": 270,
+            "cpu3_energy": 188,
+            "cpu_energy": 932,
+            "energy": 4182
+          },
+          "seconds": 5.775595776969567
+        },
+        {
+          "label": "elasticity_p2/spd-isai",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "spd-isai",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 8456,
+            "accel1_energy": 4922,
+            "accel2_energy": 4512,
+            "accel3_energy": 5020,
+            "cpu0_energy": 2405,
+            "cpu1_energy": 1775,
+            "cpu2_energy": 2423,
+            "cpu3_energy": 1676,
+            "cpu_energy": 8279,
+            "energy": 36947
+          },
+          "seconds": 50.674721863819286
+        },
+        {
+          "label": "elasticity_p2/mg-pgm",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pgm",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 920,
+            "accel1_energy": 531,
+            "accel2_energy": 486,
+            "accel3_energy": 536,
+            "cpu0_energy": 261,
+            "cpu1_energy": 194,
+            "cpu2_energy": 262,
+            "cpu3_energy": 182,
+            "cpu_energy": 899,
+            "energy": 3963
+          },
+          "seconds": 5.477486826945096
+        },
+        {
+          "label": "elasticity_p2/mg-pmis",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pmis",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 797,
+            "accel1_energy": 505,
+            "accel2_energy": 463,
+            "accel3_energy": 512,
+            "cpu0_energy": 252,
+            "cpu1_energy": 181,
+            "cpu2_energy": 248,
+            "cpu3_energy": 173,
+            "cpu_energy": 854,
+            "energy": 3708
+          },
+          "seconds": 5.275688403984532
+        },
+        {
+          "label": "elasticity_p2/mg-uniform",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-uniform",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/elasticity_p2.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1264,
+            "accel1_energy": 827,
+            "accel2_energy": 762,
+            "accel3_energy": 845,
+            "cpu0_energy": 411,
+            "cpu1_energy": 302,
+            "cpu2_energy": 409,
+            "cpu3_energy": 279,
+            "cpu_energy": 1401,
+            "energy": 6050
+          },
+          "seconds": 8.47838391107507
+        },
+        {
+          "label": "convection_diffusion/jacobi",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "jacobi",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1727,
+            "accel1_energy": 1206,
+            "accel2_energy": 1104,
+            "accel3_energy": 1230,
+            "cpu0_energy": 581,
+            "cpu1_energy": 435,
+            "cpu2_energy": 595,
+            "cpu3_energy": 415,
+            "cpu_energy": 2026,
+            "energy": 8664
+          },
+          "seconds": 12.34270234615542
+        },
+        {
+          "label": "convection_diffusion/ilu",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 2556,
+            "accel1_energy": 1176,
+            "accel2_energy": 1075,
+            "accel3_energy": 1196,
+            "cpu0_energy": 566,
+            "cpu1_energy": 427,
+            "cpu2_energy": 574,
+            "cpu3_energy": 401,
+            "cpu_energy": 1968,
+            "energy": 9457
+          },
+          "seconds": 12.083396627102047
+        },
+        {
+          "label": "convection_diffusion/ilu-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 4572,
+            "accel1_energy": 2032,
+            "accel2_energy": 1865,
+            "accel3_energy": 2078,
+            "cpu0_energy": 978,
+            "cpu1_energy": 730,
+            "cpu2_energy": 999,
+            "cpu3_energy": 695,
+            "cpu_energy": 3402,
+            "energy": 16318
+          },
+          "seconds": 21.19299395289272
+        },
+        {
+          "label": "convection_diffusion/general-isai",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "general-isai",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1151,
+            "accel1_energy": 587,
+            "accel2_energy": 539,
+            "accel3_energy": 596,
+            "cpu0_energy": 292,
+            "cpu1_energy": 213,
+            "cpu2_energy": 287,
+            "cpu3_energy": 200,
+            "cpu_energy": 992,
+            "energy": 4696
+          },
+          "seconds": 5.877758573973551
+        },
+        {
+          "label": "convection_diffusion/mg-pgm",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pgm",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 971,
+            "accel1_energy": 527,
+            "accel2_energy": 483,
+            "accel3_energy": 543,
+            "cpu0_energy": 264,
+            "cpu1_energy": 191,
+            "cpu2_energy": 261,
+            "cpu3_energy": 186,
+            "cpu_energy": 902,
+            "energy": 3974
+          },
+          "seconds": 5.375071497168392
+        },
+        {
+          "label": "convection_diffusion/mg-pmis",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pmis",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 884,
+            "accel1_energy": 537,
+            "accel2_energy": 490,
+            "accel3_energy": 545,
+            "cpu0_energy": 268,
+            "cpu1_energy": 192,
+            "cpu2_energy": 263,
+            "cpu3_energy": 184,
+            "cpu_energy": 907,
+            "energy": 3989
+          },
+          "seconds": 5.5751524111256
+        },
+        {
+          "label": "convection_diffusion/mg-uniform",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-uniform",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/convection_diffusion.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1213,
+            "accel1_energy": 751,
+            "accel2_energy": 688,
+            "accel3_energy": 766,
+            "cpu0_energy": 378,
+            "cpu1_energy": 270,
+            "cpu2_energy": 369,
+            "cpu3_energy": 252,
+            "cpu_energy": 1269,
+            "energy": 5556
+          },
+          "seconds": 7.67721086111851
+        },
+        {
+          "label": "curl_curl/jacobi",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "jacobi",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1049,
+            "accel1_energy": 717,
+            "accel2_energy": 655,
+            "accel3_energy": 729,
+            "cpu0_energy": 360,
+            "cpu1_energy": 258,
+            "cpu2_energy": 355,
+            "cpu3_energy": 245,
+            "cpu_energy": 1218,
+            "energy": 5193
+          },
+          "seconds": 7.531938296975568
+        },
+        {
+          "label": "curl_curl/ilu",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1001,
+            "accel1_energy": 682,
+            "accel2_energy": 624,
+            "accel3_energy": 701,
+            "cpu0_energy": 335,
+            "cpu1_energy": 248,
+            "cpu2_energy": 338,
+            "cpu3_energy": 235,
+            "cpu_energy": 1156,
+            "energy": 5009
+          },
+          "seconds": 6.877798971021548
+        },
+        {
+          "label": "curl_curl/ilu-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ilu-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1291,
+            "accel1_energy": 679,
+            "accel2_energy": 628,
+            "accel3_energy": 697,
+            "cpu0_energy": 334,
+            "cpu1_energy": 252,
+            "cpu2_energy": 333,
+            "cpu3_energy": 230,
+            "cpu_energy": 1149,
+            "energy": 5264
+          },
+          "seconds": 7.076313573867083
+        },
+        {
+          "label": "curl_curl/ic",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 888,
+            "accel1_energy": 525,
+            "accel2_energy": 483,
+            "accel3_energy": 537,
+            "cpu0_energy": 265,
+            "cpu1_energy": 189,
+            "cpu2_energy": 264,
+            "cpu3_energy": 176,
+            "cpu_energy": 894,
+            "energy": 3950
+          },
+          "seconds": 5.424884649924934
+        },
+        {
+          "label": "curl_curl/ic-syncfree",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "ic-syncfree",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1411,
+            "accel1_energy": 733,
+            "accel2_energy": 672,
+            "accel3_energy": 746,
+            "cpu0_energy": 363,
+            "cpu1_energy": 269,
+            "cpu2_energy": 361,
+            "cpu3_energy": 248,
+            "cpu_energy": 1241,
+            "energy": 5631
+          },
+          "seconds": 7.42721286485903
+        },
+        {
+          "label": "curl_curl/spd-isai",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "spd-isai",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 881,
+            "accel1_energy": 504,
+            "accel2_energy": 463,
+            "accel3_energy": 513,
+            "cpu0_energy": 253,
+            "cpu1_energy": 184,
+            "cpu2_energy": 253,
+            "cpu3_energy": 173,
+            "cpu_energy": 863,
+            "energy": 3872
+          },
+          "seconds": 5.3238938429858536
+        },
+        {
+          "label": "curl_curl/mg-pgm",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pgm",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 925,
+            "accel1_energy": 523,
+            "accel2_energy": 484,
+            "accel3_energy": 539,
+            "cpu0_energy": 261,
+            "cpu1_energy": 192,
+            "cpu2_energy": 260,
+            "cpu3_energy": 181,
+            "cpu_energy": 894,
+            "energy": 3959
+          },
+          "seconds": 5.426521732937545
+        },
+        {
+          "label": "curl_curl/mg-pmis",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-pmis",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 967,
+            "accel1_energy": 651,
+            "accel2_energy": 596,
+            "accel3_energy": 663,
+            "cpu0_energy": 319,
+            "cpu1_energy": 240,
+            "cpu2_energy": 320,
+            "cpu3_energy": 216,
+            "cpu_energy": 1095,
+            "energy": 4722
+          },
+          "seconds": 6.676922060083598
+        },
+        {
+          "label": "curl_curl/mg-uniform",
+          "args": [
+            "-executor",
+            "cuda",
+            "-warmup",
+            "1",
+            "-repetitions",
+            "5",
+            "-gpu_timer",
+            "-repetition_growth_factor",
+            "1",
+            "-timer_method",
+            "median",
+            "-seed",
+            "42",
+            "-detailed=false",
+            "-formats",
+            "csr",
+            "-preconditioners",
+            "mg-uniform",
+            "-input_matrix",
+            "/capstor/store/cscs/userlab/d131/cb/matrices/fem/curl_curl.bin"
+          ],
+          "status": "ok",
+          "exit_code": 0,
+          "reason": null,
+          "failures": [],
+          "energy_j": {
+            "accel0_energy": 1152,
+            "accel1_energy": 703,
+            "accel2_energy": 641,
+            "accel3_energy": 717,
+            "cpu0_energy": 356,
+            "cpu1_energy": 253,
+            "cpu2_energy": 351,
+            "cpu3_energy": 237,
+            "cpu_energy": 1197,
+            "energy": 5210
+          },
+          "seconds": 7.127499007154256
+        }
+      ]
+    }
+  },
+  "build": {
+    "configured": true,
+    "fresh": true,
+    "seconds": 342.25893065612763,
+    "cmake_cache": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CUDA_COMPILER": "/user-environment/env/default/bin/nvcc",
+      "CMAKE_CUDA_FLAGS": "",
+      "CMAKE_CUDA_FLAGS_DEBUG": "-g",
+      "CMAKE_CUDA_FLAGS_MINSIZEREL": "-O1 -DNDEBUG",
+      "CMAKE_CUDA_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_CUDA_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+      "CMAKE_CUDA_HOST_COMPILER": "g++",
+      "CMAKE_CXX_COMPILER": "/user-environment/env/default/bin/g++",
+      "CMAKE_CXX_FLAGS": "",
+      "CMAKE_CXX_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+      "CMAKE_CXX_FLAGS_COVERAGE": "-g -O0 --coverage",
+      "CMAKE_CXX_FLAGS_DEBUG": "-g",
+      "CMAKE_CXX_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+      "CMAKE_CXX_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+      "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+      "CMAKE_CXX_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+      "CMAKE_CXX_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+      "CMAKE_C_COMPILER": "gcc",
+      "CMAKE_EXE_LINKER_FLAGS": "",
+      "CMAKE_EXE_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_EXE_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_EXE_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_HIP_FLAGS_ASAN": "-g -O1 -fsanitize=address -fno-omit-frame-pointer",
+      "CMAKE_HIP_FLAGS_COVERAGE": "-g -O0 --coverage",
+      "CMAKE_HIP_FLAGS_LSAN": "-g -O1 -fsanitize=leak",
+      "CMAKE_HIP_FLAGS_TSAN": "-g -O1 -fsanitize=thread -fno-omit-frame-pointer -fPIC",
+      "CMAKE_HIP_FLAGS_UBSAN": "-g -O1 -fsanitize=undefined -static-libubsan",
+      "CMAKE_MODULE_LINKER_FLAGS": "",
+      "CMAKE_MODULE_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_MODULE_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_SHARED_LINKER_FLAGS": "",
+      "CMAKE_SHARED_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_SHARED_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "CMAKE_STATIC_LINKER_FLAGS": "",
+      "CMAKE_STATIC_LINKER_FLAGS_DEBUG": "",
+      "CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL": "",
+      "CMAKE_STATIC_LINKER_FLAGS_RELEASE": "",
+      "CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO": "",
+      "GINKGO_BENCHMARK_ENABLE_TUNING": "OFF",
+      "GINKGO_BUILD_BENCHMARKS": "ON",
+      "GINKGO_BUILD_CUDA": "ON",
+      "GINKGO_BUILD_DOC": "OFF",
+      "GINKGO_BUILD_EXAMPLES": "OFF",
+      "GINKGO_BUILD_HIP": "OFF",
+      "GINKGO_BUILD_MPI": "OFF",
+      "GINKGO_BUILD_OMP": "ON",
+      "GINKGO_BUILD_PAPI_SDE": "OFF",
+      "GINKGO_BUILD_REFERENCE": "ON",
+      "GINKGO_BUILD_SYCL": "OFF",
+      "GINKGO_BUILD_TESTS": "OFF",
+      "GINKGO_BUILD_UMPIRE": "OFF",
+      "GINKGO_CHECK_CIRCULAR_DEPS": "OFF",
+      "GINKGO_CI_TEST_OMP_PARALLELISM": "4",
+      "GINKGO_CONFIG_LOG_DETAILED": "OFF",
+      "GINKGO_CUDA_ARCHITECTURES": "90",
+      "GINKGO_DEVEL_TOOLS": "OFF",
+      "GINKGO_DPCPP_SINGLE_MODE": "OFF",
+      "GINKGO_ENABLE_BFLOAT16": "OFF",
+      "GINKGO_ENABLE_HALF": "OFF",
+      "GINKGO_EXTENSION_KOKKOS_CHECK_TYPE_ALIGNMENT": "ON",
+      "GINKGO_FAST_TESTS": "OFF",
+      "GINKGO_FORCE_GPU_AWARE_MPI": "OFF",
+      "GINKGO_HIP_AMD_UNSAFE_ATOMIC": "ON",
+      "GINKGO_INSTALL_RPATH": "ON",
+      "GINKGO_INSTALL_RPATH_DEPENDENCIES": "OFF",
+      "GINKGO_INSTALL_RPATH_ORIGIN": "ON",
+      "GINKGO_JACOBI_FULL_OPTIMIZATIONS": "OFF",
+      "GINKGO_MIXED_PRECISION": "OFF",
+      "GINKGO_SKIP_DEPENDENCY_UPDATE": "ON",
+      "GINKGO_SPLIT_TEMPLATE_INSTANTIATIONS": "ON",
+      "GINKGO_TEST_NONDEFAULT_STREAM": "OFF",
+      "GINKGO_VERBOSE_LEVEL": "1",
+      "GINKGO_WITH_CCACHE": "ON",
+      "GINKGO_WITH_CLANG_TIDY": "OFF",
+      "GINKGO_WITH_IWYU": "OFF"
+    }
+  },
+  "pm_counters": {
+    "accel0_energy": "3192823871 J 1796650216881218 us",
+    "accel0_power": "87 W 1796650216881218 us",
+    "accel0_power_cap": "900 W",
+    "accel1_energy": "2997305995 J 1796650216903313 us",
+    "accel1_power": "97 W 1796650216903313 us",
+    "accel1_power_cap": "900 W",
+    "accel2_energy": "2937996469 J 1796650216919608 us",
+    "accel2_power": "89 W 1796650216919608 us",
+    "accel2_power_cap": "900 W",
+    "accel3_energy": "2951942636 J 1796650216941205 us",
+    "accel3_power": "99 W 1796650216941205 us",
+    "accel3_power_cap": "900 W",
+    "cpu0_energy": "1082016674 J 1796650216890555 us",
+    "cpu0_power": "45 W 1796650216890555 us",
+    "cpu0_temp": "33 C 1796650216876288 us",
+    "cpu1_energy": "881326572 J 1796650216900514 us",
+    "cpu1_power": "36 W 1796650216900514 us",
+    "cpu1_temp": "34 C 1796650216876301 us",
+    "cpu2_energy": "978347899 J 1796650216902687 us",
+    "cpu2_power": "48 W 1796650216902687 us",
+    "cpu2_temp": "34 C 1796650216879230 us",
+    "cpu3_energy": "889511633 J 1796650216888945 us",
+    "cpu3_power": "34 W 1796650216888945 us",
+    "cpu3_temp": "33 C 1796650216881940 us",
+    "cpu_energy": "3831202778 J 1796650216902687 us",
+    "cpu_power": "163 W 1796650216902687 us",
+    "energy": "18703999705 J 1796650216743026 us",
+    "freshness": "87160492",
+    "generation": "63",
+    "power": "641 W 1796650216743026 us",
+    "power_cap": "2852 W",
+    "raw_scan_hz": "10",
+    "startup": "1784044433273300",
+    "version": "3"
+  },
+  "stream": {
+    "url": "https://github.com/UoB-HPC/BabelStream.git",
+    "commit": "17ab377b0e919e14fd3df2b67268761fdac8abb3",
+    "array_size": 134217728,
+    "num_times": 100,
+    "results": {
+      "copy": {
+        "bandwidth": 3528800000000.0,
+        "avg_bandwidth": 3519263921810.2686,
+        "min_runtime": 0.000608559,
+        "max_runtime": 0.000616846,
+        "avg_runtime": 0.000610208
+      },
+      "mul": {
+        "bandwidth": 3465930000000.0,
+        "avg_bandwidth": 3461137125178.9004,
+        "min_runtime": 0.000619598,
+        "max_runtime": 0.000625358,
+        "avg_runtime": 0.000620456
+      },
+      "add": {
+        "bandwidth": 3706550000000.0,
+        "avg_bandwidth": 3696312509495.4507,
+        "min_runtime": 0.000869063,
+        "max_runtime": 0.000875367,
+        "avg_runtime": 0.00087147
+      },
+      "triad": {
+        "bandwidth": 3699880000000.0,
+        "avg_bandwidth": 3691032172399.529,
+        "min_runtime": 0.00087063,
+        "max_runtime": 0.000875079,
+        "avg_runtime": 0.000872717
+      },
+      "dot": {
+        "bandwidth": 3668650000000.0,
+        "avg_bandwidth": 3643552956266.7974,
+        "min_runtime": 0.00058536,
+        "max_runtime": 0.000596847,
+        "avg_runtime": 0.000589392
+      }
+    },
+    "seconds": 6.801137977046892,
+    "gpu_after": {
+      "nvidia-smi": {
+        "Timestamp": "Mon Dec  7 14:36:14 2026",
+        "Driver Version": "595.91.07",
+        "CUDA Version": "13.2",
+        "Attached GPUs": "4",
+        "GPU 00000009:01:00.0": {
+          "Performance State": "P0",
+          "Clocks Event Reasons": {
+            "Idle": "Not Active",
+            "Applications Clocks Setting": "Not Active",
+            "SW Power Cap": "Not Active",
+            "HW Slowdown": "Not Active",
+            "HW Thermal Slowdown": "Not Active",
+            "HW Power Brake Slowdown": "Not Active",
+            "Sync Boost": "Not Active",
+            "SW Thermal Slowdown": "Not Active",
+            "Display Clock Setting": "Not Active"
+          },
+          "Clocks Event Reasons Counters": {
+            "SW Power Capping": "454749184408 us",
+            "Sync Boost": "0 us",
+            "SW Thermal Slowdown": "0 us",
+            "HW Thermal Slowdown": "0 us",
+            "HW Power Braking": "0 us"
+          },
+          "Sparse Operation Mode": "Disabled",
+          "ECC Mode": {
+            "Current": "Enabled",
+            "Pending": "Enabled"
+          },
+          "ECC Errors": {
+            "Volatile": {
+              "SRAM Correctable": "0",
+              "SRAM Uncorrectable Parity": "0",
+              "SRAM Uncorrectable SEC-DED": "0",
+              "DRAM Correctable": "0",
+              "DRAM Uncorrectable": "0"
+            },
+            "Aggregate": {
+              "SRAM Correctable": "17415",
+              "SRAM Uncorrectable Parity": "0",
+              "SRAM Uncorrectable SEC-DED": "0",
+              "DRAM Correctable": "0",
+              "DRAM Uncorrectable": "0",
+              "SRAM Threshold Exceeded": "No"
+            },
+            "Aggregate Uncorrectable SRAM Sources": {
+              "SRAM L2": "0",
+              "SRAM SM": "0",
+              "SRAM Microcontroller": "0",
+              "SRAM PCIE": "0",
+              "SRAM Other": "0"
+            },
+            "Channel Repair Pending": "No",
+            "TPC Repair Pending": "No",
+            "Unrepairable Memory": "No"
+          },
+          "Temperature": {
+            "GPU Current Temp": "29 C",
+            "GPU T.Limit Temp": "58 C",
+            "GPU Shutdown T.Limit Temp": "-8 C",
+            "GPU Slowdown T.Limit Temp": "-2 C",
+            "GPU Max Operating T.Limit Temp": "0 C",
+            "GPU Target Temperature": "N/A",
+            "Memory Current Temp": "36 C",
+            "Memory Max Operating T.Limit Temp": "0 C"
+          },
+          "GPU Power Readings": {
+            "Average Power Draw": "140.10 W",
+            "Instantaneous Power Draw": "140.50 W",
+            "Current Power Limit": "900.00 W",
+            "Requested Power Limit": "900.00 W",
+            "Default Power Limit": "900.00 W",
+            "Min Power Limit": "100.00 W",
+            "Max Power Limit": "900.00 W"
+          },
+          "Power Samples": {
+            "Duration": "2.38 sec",
+            "Number of Samples": "119",
+            "Max": "514.78 W",
+            "Min": "86.19 W",
+            "Avg": "180.62 W"
+          },
+          "GPU Memory Power Readings": {
+            "Average Power Draw": "16.29 W",
+            "Instantaneous Power Draw": "N/A"
+          },
+          "Module Power Readings": {
+            "Average Power Draw": "231.40 W",
+            "Instantaneous Power Draw": "228.32 W",
+            "Current Power Limit": "660.12 W",
+            "Requested Power Limit": "1000.00 W",
+            "Default Power Limit": "1000.00 W",
+            "Min Power Limit": "200.00 W",
+            "Max Power Limit": "1000.00 W"
+          },
+          "EDPp Multiplier": "0.00%",
+          "Clocks": {
+            "Graphics": "1980 MHz",
+            "SM": "1980 MHz",
+            "Memory": "2619 MHz",
+            "Video": "1545 MHz"
+          },
+          "Applications Clocks": {
+            "Graphics": "Requested functionality has been deprecated",
+            "Memory": "Requested functionality has been deprecated"
+          },
+          "Default Applications Clocks": {
+            "Graphics": "Requested functionality has been deprecated",
+            "Memory": "Requested functionality has been deprecated"
+          },
+          "Deferred Clocks": {
+            "Memory": "N/A"
+          },
+          "Max Clocks": {
+            "Graphics": "1980 MHz",
+            "SM": "1980 MHz",
+            "Memory": "2619 MHz",
+            "Video": "1545 MHz"
+          },
+          "Max Customer Boost Clocks": {
+            "Graphics": "1980 MHz"
+          },
+          "SM Clock Samples": {
+            "Duration": "Not Found",
+            "Number of Samples": "Not Found",
+            "Max": "Not Found",
+            "Min": "Not Found",
+            "Avg": "Not Found"
+          },
+          "Memory Clock Samples": {
+            "Duration": "Not Found",
+            "Number of Samples": "Not Found",
+            "Max": "Not Found",
+            "Min": "Not Found",
+            "Avg": "Not Found"
+          },
+          "Clock Policy": {
+            "Auto Boost": "N/A",
+            "Auto Boost Default": "N/A"
+          }
+        }
+      }
+    }
+  },
+  "kernels": {
+    "status": "ok",
+    "seconds": 2063.420622996986,
+    "cases": [
+      {
+        "key": "preconditioner/mg-pgm/curl_curl",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.782008728012443
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 15.912691339151934
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 30.5543249968905
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 13.588325501186773
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 38.26559330406599
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 37.7649248149246
+          }
+        ],
+        "seconds": 143.10707295895554
+      },
+      {
+        "key": "preconditioner/mg-uniform/curl_curl",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 10.78343394305557
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 15.211236889008433
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 24.24896867806092
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 12.286466514924541
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 29.75784299010411
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 31.45964134996757
+          }
+        ],
+        "seconds": 123.96880564489402
+      },
+      {
+        "key": "preconditioner/mg-pmis/curl_curl",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.328159830998629
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 14.862452016910538
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 27.400333049008623
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 12.987565536983311
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 34.5113357140217
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 34.163451147964224
+          }
+        ],
+        "seconds": 130.45981000503525
+      },
+      {
+        "key": "preconditioner/mg-pgm/elasticity_p2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.778917524032295
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 14.709910274948925
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 29.504353841068223
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 13.486570229986683
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 37.064504090929404
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 37.01448824303225
+          }
+        ],
+        "seconds": 138.80438758200034
+      },
+      {
+        "key": "preconditioner/mg-uniform/elasticity_p2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 9.332762165926397
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 14.762095120036975
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 23.79702064814046
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 12.035923468880355
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 28.36884976690635
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 28.3041431568563
+          }
+        ],
+        "seconds": 116.77249822299927
+      },
+      {
+        "key": "preconditioner/mg-pmis/elasticity_p2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.2799115150701255
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 14.31159164593555
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 24.899209847906604
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 12.435475148027763
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 30.55695812497288
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 30.510065793059766
+          }
+        ],
+        "seconds": 119.22666529682465
+      },
+      {
+        "key": "spmv/csr/ecology2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 3.627324885223061
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.455669109011069
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.276358728064224
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.926209521945566
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.72809429699555
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.9765771680977196
+          }
+        ],
+        "seconds": 35.069478545105085
+      },
+      {
+        "key": "spmv/coo/ecology2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.7252980459015816
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.705144177889451
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.825940311187878
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.226060344139114
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.328288970049471
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 5.076630093855783
+          }
+        ],
+        "seconds": 34.96316463709809
+      },
+      {
+        "key": "spmv/hybrid/ecology2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.223160358145833
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.608796471962705
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.776157863903791
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.7263673529960215
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.27782087912783
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.8760446819942445
+          }
+        ],
+        "seconds": 33.57379738497548
+      },
+      {
+        "key": "spmv/sellp/ecology2",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.4249486629851162
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.306013230932876
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.826020603068173
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.726323585957289
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.727359686046839
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.77668342506513
+          }
+        ],
+        "seconds": 32.87739954190329
+      },
+      {
+        "key": "spmv/csr/audikw1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 7.081400299910456
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 15.86301062698476
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 9.279584041796625
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 8.931148621952161
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 8.780843584099784
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 10.832745768129826
+          }
+        ],
+        "seconds": 60.84865193394944
+      },
+      {
+        "key": "spmv/coo/audikw1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.279259558999911
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 15.661338177043945
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 9.282107562059537
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 9.732273559086025
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 9.13136468292214
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 8.781056438107044
+          }
+        ],
+        "seconds": 58.93259788816795
+      },
+      {
+        "key": "spmv/hybrid/audikw1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.228643094887957
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 15.509183860849589
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 9.231837551109493
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 9.083787389099598
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 9.032231297111139
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 8.833231328055263
+          }
+        ],
+        "seconds": 58.012468290980905
+      },
+      {
+        "key": "spmv/sellp/audikw1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.629766269819811
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 17.364102863008156
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 8.728739022975788
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 8.680459958035499
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 8.78257088502869
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 10.132752129808068
+          }
+        ],
+        "seconds": 60.40337081090547
+      },
+      {
+        "key": "spmv/csr/TSOPF_RS_b2383_c1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 3.877110615838319
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 12.006659607868642
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.431009138002992
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.675701784901321
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 6.829131026985124
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 7.579186785034835
+          }
+        ],
+        "seconds": 41.50606789207086
+      },
+      {
+        "key": "spmv/coo/TSOPF_RS_b2383_c1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.775332730030641
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 12.30562795093283
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.627068712841719
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.37678195303306
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.378053660970181
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 7.028613575967029
+          }
+        ],
+        "seconds": 38.81314637279138
+      },
+      {
+        "key": "spmv/hybrid/TSOPF_RS_b2383_c1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 4.6778934029862285
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.805503507843241
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.376934972126037
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.329187794821337
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.584806306054816
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 5.5786368229892105
+          }
+        ],
+        "seconds": 38.43411607015878
+      },
+      {
+        "key": "spmv/sellp/TSOPF_RS_b2383_c1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.675189708825201
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 13.85923151904717
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.327131250174716
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.37625426100567
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.427519898861647
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 5.326629473129287
+          }
+        ],
+        "seconds": 38.06702237902209
+      },
+      {
+        "key": "spmv/csr/com-Orkut",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 16.440771522000432
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 27.977309967158362
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 18.441431439016014
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 18.993727672146633
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 18.492399904876947
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 19.3422085091006
+          }
+        ],
+        "seconds": 119.76367618795484
+      },
+      {
+        "key": "spmv/coo/com-Orkut",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 15.939995740074664
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 26.181182947009802
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 18.56546026887372
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 18.545553317992017
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 18.591897269012406
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 18.49321157601662
+          }
+        ],
+        "seconds": 116.41725157899782
+      },
+      {
+        "key": "spmv/hybrid/com-Orkut",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 15.838950345059857
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 27.725966593949124
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 18.690792500972748
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 19.795291931834072
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 18.84170691506006
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 19.74514288082719
+          }
+        ],
+        "seconds": 120.72498440393247
+      },
+      {
+        "key": "spgemm/poisson_p1",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 6.530391867039725
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 14.113159070024267
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 8.079867330146953
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 7.778938145842403
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 8.231400562915951
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 8.330647385912016
+          }
+        ],
+        "seconds": 53.156861779047176
+      },
+      {
+        "key": "spgemm/elasticity_p2_graded",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 4.827983705094084
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 12.61152858287096
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 6.178665213054046
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 7.379110659006983
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 7.329948991071433
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 6.278417278081179
+          }
+        ],
+        "seconds": 44.69543122104369
+      },
+      {
+        "key": "blas/dot/1048576",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.3251321411225945
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.506945806089789
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.676305040949956
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.327742690918967
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.6783206288237125
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.62618522788398
+          }
+        ],
+        "seconds": 34.21002429397777
+      },
+      {
+        "key": "blas/dot/16777216",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.8754956859629601
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.157346489839256
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.0267138129565865
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.979515695013106
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.478461348917335
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 6.378025152953342
+          }
+        ],
+        "seconds": 33.97612080001272
+      },
+      {
+        "key": "blas/dot/134217728",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 2.126372704980895
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.906323059927672
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.575279714073986
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.530560977989808
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.776783453999087
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.6793759691063315
+          }
+        ],
+        "seconds": 32.69858286320232
+      },
+      {
+        "key": "blas/axpy/1048576",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.9246006689500064
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 16.382510527968407
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 6.1404438929166645
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.69119093217887
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.726049561984837
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.977712811902165
+          }
+        ],
+        "seconds": 38.915411290945485
+      },
+      {
+        "key": "blas/axpy/16777216",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.9247284410521388
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.25730706192553
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.525337285129353
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.328799102921039
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 5.529495578957722
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 5.027977248188108
+          }
+        ],
+        "seconds": 33.66639513405971
+      },
+      {
+        "key": "blas/axpy/134217728",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.9766432459000498
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.107787979999557
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.627852196805179
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.979656444163993
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.528240883024409
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.72789860307239
+          }
+        ],
+        "seconds": 32.021949799964204
+      },
+      {
+        "key": "blas/gemv/2048",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 3.7758543170057237
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.807936002034694
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.576179916970432
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.776016222080216
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.426952892914414
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.426419980125502
+          }
+        ],
+        "seconds": 33.866714862175286
+      },
+      {
+        "key": "blas/gemv/8192",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.9772012571338564
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 11.11141504603438
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 5.578842369141057
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 5.026852742070332
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.977390500018373
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.548523487057537
+          }
+        ],
+        "seconds": 33.29350629309192
+      },
+      {
+        "key": "blas/gemv/32768",
+        "status": "ok",
+        "reason": null,
+        "passes": [
+          {
+            "name": "time",
+            "exit_code": 0,
+            "seconds": 1.8746944409795105
+          },
+          {
+            "name": "trace",
+            "exit_code": 0,
+            "seconds": 10.956537818070501
+          },
+          {
+            "name": "counters-0",
+            "exit_code": 0,
+            "seconds": 4.978299866896123
+          },
+          {
+            "name": "counters-1",
+            "exit_code": 0,
+            "seconds": 4.575797267956659
+          },
+          {
+            "name": "counters-2",
+            "exit_code": 0,
+            "seconds": 4.7273086060304195
+          },
+          {
+            "name": "counters-3",
+            "exit_code": 0,
+            "seconds": 4.676769146928564
+          }
+        ],
+        "seconds": 31.883842444047332
+      }
+    ]
+  },
+  "ci": {
+    "job_id": 18718616996,
+    "job_url": "https://gitlab.com/cscs-ci/ci-testing/webhook-ci/mirrors/5475236486706868/8339430553009009/-/jobs/18718616996",
+    "pipeline_id": 3164398619,
+    "pipeline_url": "https://gitlab.com/cscs-ci/ci-testing/webhook-ci/mirrors/5475236486706868/8339430553009009/-/pipelines/3164398619"
+  }
+}

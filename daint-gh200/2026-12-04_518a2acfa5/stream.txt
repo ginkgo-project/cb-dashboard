@@ -1,0 +1,11 @@
+CUDA Driver: 13020
+CUDA Device 0: "NVIDIA GH200 120GB" 132 SMs(9,0) Memory: 2619 MHz x 6144-bit = 4022.78 GB/s PEAK, ECC is ON
+Memory Allocation: DEFAULT
+Parallel for kernel config: thread blocks of size 256
+Reduction kernel config: 528 groups of (fixed) size 1024
+function,num_times,n_elements,sizeof,max_MB_per_sec,min_runtime,max_runtime,avg_runtime
+Copy,100,134217728,8,3.5288e+06,0.000608559,0.000616846,0.000610208
+Mul,100,134217728,8,3.46593e+06,0.000619598,0.000625358,0.000620456
+Add,100,134217728,8,3.70655e+06,0.000869063,0.000875367,0.00087147
+Triad,100,134217728,8,3.69988e+06,0.00087063,0.000875079,0.000872717
+Dot,100,134217728,8,3.66865e+06,0.00058536,0.000596847,0.000589392
